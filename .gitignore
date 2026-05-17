@@ -1,0 +1,5 @@
+nul
+.playwright-mcp/
+*.png
+.claude/
+page-full-screenshot.png
